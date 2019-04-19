@@ -58,4 +58,4 @@ wp wpam migrate https://www.example.com/files/authors.json --default-author=test
 wp wpam migrate https://www.example.com/files/authors.json --default-author=example@mydomain.com
 ```
 
-This example would try to download the JSON file from the provided URL and will set the posts's author to `4` if it exists.
+Thes examples would try to download the JSON file from the provided URL and will set the posts's author to `4` if it exists. The second and third commands are referencing the same user but using username and email, respectively, to identify the user.
