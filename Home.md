@@ -35,7 +35,7 @@ wp wpam migrate <path-or-url-to-file> [--default-author=<ID,username,email>] [--
 | path-or-url-to-file | Yes | N/A | The file path or URL to the author JSON file. |
 | default-author | No | 1 | The ID, username or email of the default author to assign when a post cannot be matched to an existing user in the new site. |
 | set-default | No | true | Determines if the default-author will be used. If this is set to false, any post which author cannot be matched to an existing user in the new site will be skipped. |
-| post-type | No | 'all' | Determines which post types the migration will be applied to. The default is 'all', which will apply to all post types. Can be a single post type (i.e. `--post-type=post`) or a comma delimited list of post types (i.e. `--post-type=post,page`). |
+| post-type | No | 'any' | Determines which post types the migration will be applied to. The default is 'any', which will apply to any post types. Can be a single post type (i.e. `--post-type=post`) or a comma delimited list of post types (i.e. `--post-type=post,page`). |
 
 ### Examples
 
